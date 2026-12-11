@@ -70,7 +70,3 @@ JdbcSqlExecutor.query(connection, query,
 ```
 
 Use the callback to process results incrementally. SQL values are bound as parameters; identifiers are validated and emitted without quoting. Review identifiers and statements against the connected server version before use.
-
-## Provenance
-
-This project is the Apache IoTDB counterpart of [`yz4322gly/TDengineUtil`](https://github.com/yz4322gly/TDengineUtil), a TDengine connector integration. The upstream repository publishes no reusable license, so this is an independent implementation written for Apache IoTDB and referenced for scope and behaviour only; no upstream code is included.
