@@ -70,3 +70,7 @@ JdbcSqlExecutor.query(connection, query,
 ```
 
 使用回调逐行处理结果。SQL 值通过参数绑定；标识符经过校验后不加引号。使用前请根据连接的服务端版本检查标识符和语句。
+
+## 上游来源
+
+本项目是 [`yz4322gly/TDengineUtil`](https://github.com/yz4322gly/TDengineUtil) 的 Apache IoTDB 对应实现，该上游是面向 TDengine 的数据管道集成。上游仓未声明可复用的开源协议，因此本项目是面向 Apache IoTDB 独立编写的实现，仅参考上游的功能范围与行为，不含上游代码。
